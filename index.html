@@ -83,9 +83,9 @@
   <h2>3. Children's Privacy (COPPA &amp; Google Play Families)</h2>
   <p>We take children's privacy seriously and comply with the U.S. Children's Online Privacy Protection Act (COPPA, 16 CFR Part 312) and applicable state age-protection laws:</p>
   <ul>
-    <li>The app does not ask players for personal details, birthdates, or account credentials.</li>
-    <li>In jurisdictions where Google Play Age Signals applies, if adult eligibility is not confirmed, ads, in-app purchases, and analytics remain disabled.</li>
-    <li>All ads requested by the app are restricted to G-rated, non-personalized (<code>npa=1</code>), restricted-processing (<code>rdp=1</code>) inventory with no Advertising ID.</li>
+    <li><strong>Neutral Age Gate:</strong> On first launch of the connected store build, the app presents a neutral age-group screen (Under 13 / 13–17 / 18+). No birthdate is stored or transmitted; only a local age-group flag is kept on the device.</li>
+    <li><strong>Fail-Closed Regional Age Signals:</strong> In jurisdictions where Google Play Age Signals applies (such as Texas and California), if adult eligibility is not confirmed or if the check fails, ads, in-app purchases, and analytics remain disabled.</li>
+    <li><strong>Child &amp; Teen Ad Protections:</strong> All ads are restricted to G-rated, non-personalized (<code>npa=1</code>), restricted-processing (<code>rdp=1</code>) inventory with no Advertising ID. For users under 13, AdMob requests additionally set <code>TAG_FOR_CHILD_DIRECTED_TREATMENT_TRUE</code> and <code>TAG_FOR_UNDER_AGE_OF_CONSENT_TRUE</code>, Firebase Analytics is strictly disabled, and in-app purchases and external links require passing an adult-only Parental Gate.</li>
     <li><strong>Parent / Child Support Emails:</strong> Please do not send a child's personal information by email. If we receive an email from a child under 13, we use the email address solely for a one-time response if needed and immediately delete the address and message without retaining or sharing it.</li>
     <li><strong>Parental Rights:</strong> Parents or legal guardians may contact us at <a href="mailto:emreturkoglu47@gmail.com">emreturkoglu47@gmail.com</a> to review, request deletion of, or refuse further collection of any personal information sent to us regarding their child.</li>
   </ul>
